@@ -1,0 +1,2 @@
+import type { TextSelector } from '../model';
+export declare const rangeToSelector: (range: Range, container: HTMLElement, offsetReferenceSelector?: string) => TextSelector;

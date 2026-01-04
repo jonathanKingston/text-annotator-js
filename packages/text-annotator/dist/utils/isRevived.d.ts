@@ -1,0 +1,2 @@
+import type { TextSelector } from '../model';
+export declare const isRevived: (selector: TextSelector[]) => boolean;
